@@ -1,0 +1,1 @@
+-keep class androidx.room.** { *; }\n-keep class com.musemaster.** { *; }\n
